@@ -12,7 +12,9 @@ Permite seleccionar una solución entendible y probada a ciertos problemas, defi
 * Arquitectura Orientada a Servicios (SOA)
 * Peer to Peer
 ## Estilo basado en servicios.
-
+La arquitectura es un híbrido del estilo de arquitectura de microservicios y se considera uno de los estilos de arquitectura más pragmáticos, principalmente debido a su flexibilidad arquitectónica.
+Aunque la arquitectura basada en servicios es una arquitectura distribuida, no tiene el mismo nivel de complejidad y costo que otras arquitecturas distribuidas, como microservicios o arquitectura impulsada por eventos, lo que la convierte en una opción muy popular para muchas aplicaciones relacionadas con la empresa.
+Sigue una estructura distribuida en capas macro que consta de una interfaz de usuario implementada por separado, servicios generales remotos implementados por separado y una base de datos monolítica.
 ## Estilo orientado en servicios.
 Este estilo de arquitectura se basa en la comunicación de varios sistemas de información independientes desarrollados en diferentes lenguajes, desplegados en diferentes servidores de aplicaciones tales como IIS, tomcat, glassfish, JBoss, WebLogic, ejecutados en diferentes Sistemas Operativos como lo son Windows, Mac, Linux, y con motores de base de datos diferentes como SQL Server, MySql, Oracle, Postgress, los cuales se pueden comunicar por la red para ofrecer sus funcionalidades por medio de publicación de servicios. Esta arquitectura de software se puede realizar mediante servicios Web. Un ejemplo claro de Arquitectura Orientada a Servicios son los servicios REST 
 ## Microservicios.
